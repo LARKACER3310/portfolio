@@ -1,6 +1,84 @@
 export type ProjectRecord = { id: string; title: string; description: string; tech: string[]; features: string[]; color: string; category: string; client: string; deployment: string; statusLabel: string; status: string; image: string; fullDescription: string; challenges: string; outcome: string; images: string[]; liveUrl?: string; githubUrl?: string };
 export const projects: ProjectRecord[] = [
 {
+  "id": "buhaykaya",
+  "title": "BuhayKaya — Household & Fitness Companion",
+  "description": "Local-first Filipino household toolkit with budget-friendly recipes, meal planning, expense tracking and a gram-based fitness calorie calculator.",
+  "tech": [
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Node.js",
+    "MediaWiki API",
+    "Local Storage",
+    "PWA"
+  ],
+  "features": [
+    "Searchable Filipino recipe library with adjustable servings and pantry matching",
+    "Online recipe research with original source links and guided cooking timers",
+    "Meal planning, shopping lists, editable cost estimates and expense tracking",
+    "46 searchable food energy estimates with raw and cooked food distinctions",
+    "Real-time calories per gram and meal totals, with target-based portion calculation",
+    "Custom nutrition-label foods and date-based meal logging",
+    "Responsive interface and service-worker app-shell caching"
+  ],
+  "color": "#417c57",
+  "category": "Personal",
+  "client": "Independent household and fitness project",
+  "deployment": "Static web application · Vercel",
+  "statusLabel": "Fitness edition · Live website",
+  "status": "completed",
+  "image": "/images/projects/buhaykaya/cover.webp",
+  "fullDescription": "BuhayKaya is a local-first household companion for Filipino users who want to plan affordable meals, manage household expenses and track food intake. The fitness workspace lets users build meals from weighed ingredients, calculate calories from edible gram weights and adjust one food portion toward a user-defined target. The application stores meal logs, custom foods, pantry and budget data in the browser without an account. Food energy and price estimates are manually curated, not a live nutrition database or personalized dietary advice.",
+  "challenges": "Maintaining accurate arithmetic across gram weights and serving sizes, distinguishing raw and cooked food values, handling missing online recipe details and preserving existing household workflows without adding server dependencies.",
+  "outcome": "A responsive static application with an integrated household toolkit and fitness meal builder. All nine automated tests and the production build passed in the developer’s local environment. Live deployment of the fitness revision and offline installation have not been independently verified.",
+  "images": [
+    "/images/projects/buhaykaya/fitness-desktop.webp",
+    "/images/projects/buhaykaya/fitness-mobile.webp",
+    "/images/projects/buhaykaya/household.webp",
+    "/images/projects/buhaykaya/cooking.webp"
+  ],
+  "githubUrl": "https://github.com/larkacernexus/buhaykaya",
+  "liveUrl": "https://buhaykaya.larkacer-nexus.com/"
+},
+{
+  "id": "creator-compass",
+  "title": "Creator Compass — Content Research Radar",
+  "description": "Research-first creator workspace that combines topic-filtered online discovery, concrete recipe ideas and ready-to-film content plans.",
+  "tech": [
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Node.js",
+    "REST APIs",
+    "RSS",
+    "Local Storage"
+  ],
+  "features": [
+    "Eight creator niches with country and topic filters",
+    "Topic-filtered Google Trends and topic news research with source links",
+    "Optional server-side YouTube, Facebook and Instagram adapters",
+    "Published recipe references and structured recipe extraction when available",
+    "Serving, pantry and budget filters for local recipe ideas",
+    "Editable shooting plans, preparation checklists and downloadable outlines",
+    "Production board and publishing calendar"
+  ],
+  "color": "#b1c94e",
+  "category": "Personal",
+  "client": "Independent creator productivity project",
+  "deployment": "Web prototype · API credentials optional for core tools",
+  "statusLabel": "Interactive prototype · Social access configurable",
+  "status": "completed",
+  "image": "/images/projects/creator-compass/cover.webp",
+  "fullDescription": "Creator Compass helps creators move from research to production. Its research radar filters fetched results against the chosen niche and topic, distinguishes local ideas from retrieved sources, and preserves the original search. Cooking creators can select specific dishes, scale local recipes and turn ingredients and steps into filming plans. Its server-side adapters support Google Trends and topic news feeds; YouTube requires an API key, Facebook is limited to configured pages with permissions, and Instagram requires approved hashtag access. TikTok is an external search shortcut. No generative AI service is required.",
+  "challenges": "Integrating heterogeneous public sources, handling credentials and unavailable feeds, rejecting unrelated trends and incomplete recipe pages, and keeping source attribution distinct from generated shooting outlines.",
+  "outcome": "A functional content research and planning prototype with topic isolation, local recipe suggestions, and a production workflow. The user reported successful Google Trends retrieval; other social integrations and public deployment have not been verified. The development previews use local recipes with network requests disabled.",
+  "images": [
+    "/images/projects/creator-compass/research-desktop.webp",
+    "/images/projects/creator-compass/research-mobile.webp"
+  ]
+},
+{
   "id": "elementary-school-website",
   "title": "Nexus Elementary — School Website & Portals",
   "description": "A colorful, child-friendly elementary school website with interactive academic pathways, admissions guidance and separate school role portals.",

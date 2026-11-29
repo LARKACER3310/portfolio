@@ -11,7 +11,7 @@ export default function World(){
  const motion=useRef(0),stage=useRef<HTMLDivElement>(null),dialog=useRef<HTMLDialogElement>(null);const [active,setActive]=useState(0),[panel,setPanel]=useState<'profile'|'archive'|null>(null),[detail,setDetail]=useState<number|null>(null),[available,setAvailable]=useState(true);const [expanded,setExpanded]=useState(false),[closing,setClosing]=useState(false);const p=detail===null?null:projects[detail];
  const [query,setQuery]=useState(''),[category,setCategory]=useState('All');
  const categories=['All','Recent','Web','Desktop','Mobile','HTML Sites','Personal'];
- const recent=new Set(['elementary-school-website','bright-smile-dental-system','sda-school-system','larkacer-nexus-studio','chronos','medmind','anatomica','aether-webgl','logos-bible','fitlife-fitness-gym']);
+ const recent=new Set(['buhaykaya','creator-compass','elementary-school-website','bright-smile-dental-system','sda-school-system','larkacer-nexus-studio','chronos','medmind','anatomica','aether-webgl','logos-bible','fitlife-fitness-gym']);
  const terms=query.trim().toLowerCase().split(/\s+/).filter(Boolean);
  const filtered=projects.map((project,index)=>({project,index})).filter(({project:x})=>(category==='All'||(category==='Recent'?recent.has(x.id):x.category===category))&&terms.every(term=>[x.title,x.description,x.category,x.statusLabel,...x.tech,...x.features].join(' ').toLowerCase().includes(term)));
 
