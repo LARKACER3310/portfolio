@@ -46,3 +46,17 @@
 }
 
 .case-preview-note{font-size:12px;color:#b9c5d6;line-height:1.6;margin:12px 0 24px}
+
+/* CBI Enterprise responsive preview controls; scoped to this case study. */
+.case-device-filters{display:flex;gap:8px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid #ffffff16;background:#101827}
+.case-device-filters button{font:600 13px/1.4 system-ui;color:#b9c8dc;border:1px solid #ffffff25;border-radius:8px;background:#172235;padding:9px 15px;cursor:pointer}
+.case-device-filters button[aria-pressed=true]{background:#b9dcf4;border-color:#b9dcf4;color:#0b1727}
+.case-device-caption{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #ffffff16;color:#c9d7e7;font-size:13px}
+.case-device-caption a{color:#a6c9ed;text-decoration:underline;text-underline-offset:3px}
+.case-study .case-device-gallery .case-image-portrait img{width:auto;max-width:100%;max-height:78vh}
+.case-study .case-device-gallery .case-thumbs button{flex-basis:142px;display:flex;flex-direction:column;gap:6px;justify-content:center;align-items:center;min-width:0;padding:8px}
+.case-device-gallery .case-thumbs button span{font-size:11px;color:#cad6e6;text-align:center;line-height:1.4}
+.case-study .case-device-gallery .case-thumbs img{height:76px}
+@media(max-width:700px){.case-device-filters{padding:12px;gap:6px}.case-device-filters button{font-size:12px;padding:8px 10px}.case-device-caption{padding:10px 12px}.case-study .case-device-gallery .case-image-portrait img{max-height:72vh}.case-study .case-device-gallery .case-thumbs button{flex-basis:110px}}
+
+.case-study .case-device-gallery .case-image{padding:0;background:#e8edf3}.case-study .case-device-gallery .case-image img{max-height:78vh;border-radius:0}.case-study .case-device-gallery .case-thumbs button{flex:0 0 156px}.case-device-gallery .case-preview-note{font-size:12px;color:#b7c4d6}

@@ -1,6 +1,51 @@
 export type ProjectRecord = { id: string; title: string; description: string; tech: string[]; features: string[]; color: string; category: string; client: string; deployment: string; statusLabel: string; status: string; image: string; fullDescription: string; challenges: string; outcome: string; images: string[]; liveUrl?: string; githubUrl?: string };
 export const projects: ProjectRecord[] = [
 {
+  "id": "cbi-grade-system",
+  "title": "Central Bukidnon Institute — CBI Enterprise",
+  "description": "Full-stack school management rebuild with a blue-and-gold public website, role-based academic workspaces, student records, grading, attendance and financial management.",
+  "tech": [
+    "Laravel 12",
+    "React 19",
+    "TypeScript",
+    "Inertia.js 2",
+    "MySQL",
+    "Vite",
+    "Tailwind CSS"
+  ],
+  "features": [
+    "School-branded public website with announcements, campus information, services and contact enquiries",
+    "Role-based administrator, teacher, student and staff workspaces",
+    "Student and faculty records, sections, strands, subjects and teaching assignments",
+    "Junior and senior high school grade management with draft and publication workflows",
+    "CSV grade import and export, record search and filtering",
+    "Attendance station, school events, student fines and accountabilities",
+    "Student financial ledger with transactional balance computation and audit logging",
+    "Fresh MySQL schema, migrations and fictional demo seeders",
+    "Responsive public site and academic workspace layouts for desktop, tablet and mobile screen sizes"
+  ],
+  "color": "#1c5b89",
+  "category": "Web",
+  "client": "Central Bukidnon Institute · Independent modernization of previously delivered school system",
+  "deployment": "Local development · Private GitHub repository created",
+  "statusLabel": "Enterprise rebuild · Local development",
+  "status": "completed",
+  "image": "/images/projects/cbi-enterprise/responsive-home.webp",
+  "fullDescription": "The original Laravel and Blade school website and grade/account portal was delivered to Central Bukidnon Institute and later replaced by another school system. CBI Enterprise is an independent modernization of that earlier work, rebuilt around Laravel 12, React 19, TypeScript and Inertia.js 2. It combines public-facing school information with an authenticated role-based operations workspace. The new blue, gold and ivory theme reflects the official school emblem. A fresh MySQL schema and demo seeders support local development without using the original production database. The portfolio gallery presents source-based responsive layouts for the public homepage, sign-in screen, administrator dashboard and student records across desktop, tablet and mobile viewports.",
+  "challenges": "Replacing legacy Blade interfaces and inconsistent dependencies, consolidating duplicate database migrations, aligning academic and accounting data structures, and preserving role-scoped access while introducing a shared React interface. The rebuild separates demo data from actual school records and requires full integration and security testing before production use.",
+  "outcome": "The Laravel 12 development server and public homepage were successfully opened locally, with demo content visible. The updated source includes the academic, attendance, finance and website management workflows; full module testing and production deployment have not been verified. A separate private cbi-enterprise repository was created to preserve the original project history.",
+  "images": [
+    "/images/projects/individual-devices/cbi-grade-system/01-desktop.webp",
+    "/images/projects/individual-devices/cbi-grade-system/02-tablet.webp",
+    "/images/projects/individual-devices/cbi-grade-system/03-laptop.webp",
+    "/images/projects/individual-devices/cbi-grade-system/04-phone.webp",
+    "/images/projects/individual-devices/cbi-grade-system/05-desktop.webp",
+    "/images/projects/individual-devices/cbi-grade-system/06-desktop.webp",
+    "/images/projects/individual-devices/cbi-grade-system/07-tablet.webp",
+    "/images/projects/individual-devices/cbi-grade-system/08-phone.webp"
+]
+},
+{
   "id": "buhaykaya",
   "title": "BuhayKaya — Household & Fitness Companion",
   "description": "Local-first Filipino household toolkit with budget-friendly recipes, meal planning, expense tracking and a gram-based fitness calorie calculator.",
@@ -33,11 +78,15 @@ export const projects: ProjectRecord[] = [
   "challenges": "Maintaining accurate arithmetic across gram weights and serving sizes, distinguishing raw and cooked food values, handling missing online recipe details and preserving existing household workflows without adding server dependencies.",
   "outcome": "A responsive static application with an integrated household toolkit and fitness meal builder. All nine automated tests and the production build passed in the developer’s local environment. Live deployment of the fitness revision and offline installation have not been independently verified.",
   "images": [
-    "/images/projects/buhaykaya/fitness-desktop.webp",
-    "/images/projects/buhaykaya/fitness-mobile.webp",
-    "/images/projects/buhaykaya/household.webp",
-    "/images/projects/buhaykaya/cooking.webp"
-  ],
+    "/images/projects/individual-devices/buhaykaya/01-desktop.webp",
+    "/images/projects/individual-devices/buhaykaya/02-laptop.webp",
+    "/images/projects/individual-devices/buhaykaya/03-tablet.webp",
+    "/images/projects/individual-devices/buhaykaya/04-desktop.webp",
+    "/images/projects/individual-devices/buhaykaya/05-phone.webp",
+    "/images/projects/individual-devices/buhaykaya/06-tablet.webp",
+    "/images/projects/individual-devices/buhaykaya/07-phone.webp",
+    "/images/projects/individual-devices/buhaykaya/08-phone.webp"
+],
   "githubUrl": "https://github.com/larkacernexus/buhaykaya",
   "liveUrl": "https://buhaykaya.larkacer-nexus.com/"
 },
@@ -74,9 +123,14 @@ export const projects: ProjectRecord[] = [
   "challenges": "Integrating heterogeneous public sources, handling credentials and unavailable feeds, rejecting unrelated trends and incomplete recipe pages, and keeping source attribution distinct from generated shooting outlines.",
   "outcome": "A functional content research and planning prototype with topic isolation, local recipe suggestions, and a production workflow. The user reported successful Google Trends retrieval; other social integrations and public deployment have not been verified. The development previews use local recipes with network requests disabled.",
   "images": [
-    "/images/projects/creator-compass/research-desktop.webp",
-    "/images/projects/creator-compass/research-mobile.webp"
-  ]
+    "/images/projects/individual-devices/creator-compass/01-desktop.webp",
+    "/images/projects/individual-devices/creator-compass/02-laptop.webp",
+    "/images/projects/individual-devices/creator-compass/03-tablet.webp",
+    "/images/projects/individual-devices/creator-compass/04-phone.webp",
+    "/images/projects/individual-devices/creator-compass/05-desktop.webp",
+    "/images/projects/individual-devices/creator-compass/06-tablet.webp",
+    "/images/projects/individual-devices/creator-compass/07-phone.webp"
+]
 },
 {
   "id": "elementary-school-website",
@@ -109,13 +163,14 @@ export const projects: ProjectRecord[] = [
   "challenges": "Creating a child-friendly visual identity that remains clear and trustworthy for parents, separating public storytelling from role-specific school workflows, and keeping the interactive experience lightweight using CSS depth and Framer Motion rather than a dedicated 3D engine.",
   "outcome": "A redesigned public school website and portal entry with six new development previews. The company GitHub main branch was updated to commit 6867b16. The existing website address is retained, but the deployment of this revision has not been verified.",
   "images": [
-    "/images/projects/elementary-redesign/home.webp",
-    "/images/projects/elementary-redesign/academics.webp",
-    "/images/projects/elementary-redesign/admissions.webp",
-    "/images/projects/elementary-redesign/portal.webp",
-    "/images/projects/elementary-redesign/mobile.webp",
-    "/images/projects/elementary-redesign/family-guide.webp"
-  ],
+    "/images/projects/individual-devices/elementary-school-website/01-desktop.webp",
+    "/images/projects/individual-devices/elementary-school-website/02-laptop.webp",
+    "/images/projects/individual-devices/elementary-school-website/03-tablet.webp",
+    "/images/projects/individual-devices/elementary-school-website/04-phone.webp",
+    "/images/projects/individual-devices/elementary-school-website/05-tablet.webp",
+    "/images/projects/individual-devices/elementary-school-website/06-laptop.webp",
+    "/images/projects/individual-devices/elementary-school-website/07-phone.webp"
+],
   "liveUrl": "https://elementary-school-website.larkacer-nexus.com",
   "githubUrl": "https://github.com/larkacernexus/elementary-school-website"
 },
@@ -148,12 +203,14 @@ export const projects: ProjectRecord[] = [
   "outcome": "A responsive, interactive healthcare software demonstration. Production authentication, persistent records and actual clinic bookings remain future work.",
   "githubUrl": "https://github.com/larkacernexus/Dental-Clinic-System",
   "images": [
-    "/images/projects/bright-smile-dental-system/preview-1.webp",
-    "/images/projects/bright-smile-dental-system/preview-2.webp",
-    "/images/projects/bright-smile-dental-system/preview-3.webp",
-    "/images/projects/bright-smile-dental-system/preview-4.webp",
-    "/images/projects/bright-smile-dental-system/preview-5.webp"
-  ],
+    "/images/projects/individual-devices/bright-smile-dental-system/01-desktop.webp",
+    "/images/projects/individual-devices/bright-smile-dental-system/02-tablet.webp",
+    "/images/projects/individual-devices/bright-smile-dental-system/03-phone.webp",
+    "/images/projects/individual-devices/bright-smile-dental-system/04-desktop.webp",
+    "/images/projects/individual-devices/bright-smile-dental-system/05-laptop.webp",
+    "/images/projects/individual-devices/bright-smile-dental-system/06-desktop.webp",
+    "/images/projects/individual-devices/bright-smile-dental-system/07-desktop.webp"
+],
   "image": "/images/projects/bright-smile-dental-system/preview-1.webp"
 },
 {
@@ -187,8 +244,13 @@ export const projects: ProjectRecord[] = [
   "challenges": "Aligning Eloquent models to the existing schema, separating public routes from sensitive student records and enforcing role-specific classroom and guardian access.",
   "outcome": "A revised local school management prototype with a public-facing website and seeded test records. No successful public deployment has been confirmed.",
   "images": [
-    "/images/projects/sda-school-system/preview-1.webp"
-  ],
+    "/images/projects/individual-devices/sda-school-system/01-desktop.webp",
+    "/images/projects/individual-devices/sda-school-system/02-laptop.webp",
+    "/images/projects/individual-devices/sda-school-system/03-tablet.webp",
+    "/images/projects/individual-devices/sda-school-system/04-desktop.webp",
+    "/images/projects/individual-devices/sda-school-system/05-phone.webp",
+    "/images/projects/individual-devices/sda-school-system/06-phone.webp"
+],
   "image": "/images/projects/sda-school-system/preview-1.webp"
 },
 {
@@ -222,10 +284,12 @@ export const projects: ProjectRecord[] = [
   "outcome": "A modern software studio website with an interactive visitor experience. The latest deployment and email delivery are not independently verified.",
   "liveUrl": "https://larkacer-nexus.com/",
   "images": [
-    "/images/projects/larkacer-nexus-studio/preview-1.webp",
-    "/images/projects/larkacer-nexus-studio/preview-2.webp",
-    "/images/projects/larkacer-nexus-studio/preview-3.webp"
-  ],
+    "/images/projects/individual-devices/larkacer-nexus-studio/01-desktop.webp",
+    "/images/projects/individual-devices/larkacer-nexus-studio/02-laptop.webp",
+    "/images/projects/individual-devices/larkacer-nexus-studio/03-tablet.webp",
+    "/images/projects/individual-devices/larkacer-nexus-studio/04-phone.webp",
+    "/images/projects/individual-devices/larkacer-nexus-studio/05-phone.webp"
+],
   "image": "/images/projects/larkacer-nexus-studio/preview-1.webp"
 },
 {
@@ -260,8 +324,13 @@ export const projects: ProjectRecord[] = [
   "challenges": "Extracting chronological context, detecting shared themes, reducing repeated evidence and preserving source references while keeping research drafts editable.",
   "outcome": "An interactive historical research prototype with a public showcase and source repository. Synthesis is extractive and rule-based, not a trained AI model.",
   "images": [
-    "/images/projects/chronos/cover.svg"
-  ],
+    "/images/projects/individual-devices/chronos/01-desktop.webp",
+    "/images/projects/individual-devices/chronos/02-laptop.webp",
+    "/images/projects/individual-devices/chronos/03-phone.webp",
+    "/images/projects/individual-devices/chronos/04-tablet.webp",
+    "/images/projects/individual-devices/chronos/05-desktop.webp",
+    "/images/projects/individual-devices/chronos/06-laptop.webp"
+],
   "githubUrl": "https://github.com/LARKACER3310/chronos",
   "liveUrl": "https://chronosa.larkacer-nexus.com/"
 },
@@ -294,8 +363,15 @@ export const projects: ProjectRecord[] = [
   "challenges": "Organizing heterogeneous source data, handling network failures and preserving editable maps across file imports.",
   "outcome": "A portable medical study prototype with a public website and source code; live API behavior is not independently verified.",
   "images": [
-    "/images/projects/medmind/cover.svg"
-  ],
+    "/images/projects/individual-devices/medmind/01-desktop.webp",
+    "/images/projects/individual-devices/medmind/02-laptop.webp",
+    "/images/projects/individual-devices/medmind/03-tablet.webp",
+    "/images/projects/individual-devices/medmind/04-phone.webp",
+    "/images/projects/individual-devices/medmind/05-phone.webp",
+    "/images/projects/individual-devices/medmind/06-tablet.webp",
+    "/images/projects/individual-devices/medmind/07-laptop.webp",
+    "/images/projects/individual-devices/medmind/08-desktop.webp"
+],
   "githubUrl": "https://github.com/LARKACER3310/medmind",
   "liveUrl": "https://medmind.larkacer-nexus.com/"
 },
@@ -327,8 +403,13 @@ export const projects: ProjectRecord[] = [
   "challenges": "Managing detailed anatomical meshes, selection, camera framing and rendering performance.",
   "outcome": "An interactive educational anatomy prototype with a public website and source code, not a clinical tool.",
   "images": [
-    "/images/projects/anatomica/cover.svg"
-  ],
+    "/images/projects/individual-devices/anatomica/01-desktop.webp",
+    "/images/projects/individual-devices/anatomica/02-laptop.webp",
+    "/images/projects/individual-devices/anatomica/03-tablet.webp",
+    "/images/projects/individual-devices/anatomica/04-phone.webp",
+    "/images/projects/individual-devices/anatomica/05-tablet.webp",
+    "/images/projects/individual-devices/anatomica/06-phone.webp"
+],
   "githubUrl": "https://github.com/LARKACER3310/anatomica",
   "liveUrl": "https://anatomica.larkacer-nexus.com/"
 },
@@ -361,8 +442,12 @@ export const projects: ProjectRecord[] = [
   "challenges": "Balancing real-time rendering, cinematic camera movement and smooth interaction.",
   "outcome": "An experimental immersive web experience with a public website and source code; no real bookings or payments.",
   "images": [
-    "/images/projects/aether-webgl/cover.svg"
-  ],
+    "/images/projects/individual-devices/aether-webgl/01-desktop.webp",
+    "/images/projects/individual-devices/aether-webgl/02-laptop.webp",
+    "/images/projects/individual-devices/aether-webgl/03-tablet.webp",
+    "/images/projects/individual-devices/aether-webgl/04-desktop.webp",
+    "/images/projects/individual-devices/aether-webgl/05-phone.webp"
+],
   "githubUrl": "https://github.com/LARKACER3310/aether-webgl",
   "liveUrl": "https://aether-universe.larkacer-nexus.com/"
 },
@@ -396,8 +481,14 @@ export const projects: ProjectRecord[] = [
   "challenges": "Organizing reading, reflection and ministry workflows into a consistent interface while handling remote Scripture retrieval and responsive navigation.",
   "outcome": "A publicly accessible Bible study and ministry portfolio concept.",
   "images": [
-    "/images/projects/logos-bible/cover.svg"
-  ],
+    "/images/projects/individual-devices/logos-bible/01-desktop.webp",
+    "/images/projects/individual-devices/logos-bible/02-laptop.webp",
+    "/images/projects/individual-devices/logos-bible/03-tablet.webp",
+    "/images/projects/individual-devices/logos-bible/04-phone.webp",
+    "/images/projects/individual-devices/logos-bible/05-tablet.webp",
+    "/images/projects/individual-devices/logos-bible/06-desktop.webp",
+    "/images/projects/individual-devices/logos-bible/07-phone.webp"
+],
   "liveUrl": "https://logos-bible.larkacer-nexus.com/"
 },
     {
@@ -416,7 +507,17 @@ export const projects: ProjectRecord[] = [
       fullDescription: 'An immersive fitness website exploring cinematic storytelling through scroll-controlled video, dedicated page animations and interactive 3D gym equipment. The trainers page is available as a live demonstration.',
       challenges: 'Coordinating scroll animations, responsive layouts and 3D rendering without trapping normal page navigation.',
       outcome: 'A publicly accessible interactive website showcase.',
-      images: ['/images/projects/fitlife/cover.svg'],
+      images: [
+    "/images/projects/individual-devices/fitlife-fitness-gym/01-desktop.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/02-laptop.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/03-tablet.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/04-desktop.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/05-tablet.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/06-phone.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/07-tablet.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/08-phone.webp",
+    "/images/projects/individual-devices/fitlife-fitness-gym/09-laptop.webp"
+],
       liveUrl: 'https://fitlifegym.larkacer-nexus.com/trainers',
     },
 
@@ -491,27 +592,6 @@ export const projects: ProjectRecord[] = [
         '/images/projects/healthcare/healthcare-2.jpg',
         '/images/projects/healthcare/healthcare-3.jpg',
         '/images/projects/healthcare/healthcare-4.jpg',
-      ]
-    },
-    {
-      id: 'cbi-grade-system',
-      title: 'Central Bukidnon Institute — Grade & Account System',
-      description: 'School system for viewing grades and account balances, with role-based login and secure access. Also served as the school\'s public website.',
-      tech: ['Laravel', 'Blade', 'MySQL', 'Tailwind CSS'],
-      features: ['Grade Viewing', 'Account Balances', 'Role-Based Access'],
-      color: '#f43f5e',
-      category: 'Web',
-      client: 'Educational Institution',
-      deployment: 'Web system (internal)',
-      statusLabel: 'Delivered · Replaced',
-      status: 'completed',
-      image: '/images/projects/cbi/cbi-website-1.jpg',
-      fullDescription: 'A web-based system built with Laravel and Blade that allowed students to view their grades and account balances. It also served as the school\'s public website, including uploading of grades and management of student and faculty records. The school later moved to a newer system.',
-      challenges: 'Building a secure role-based login and keeping grade and payment data accurate across semesters.',
-      outcome: 'Delivered and used by the school until it was replaced by a newer system.',
-      images: [
-        '/images/projects/cbi/cbi-website-1.jpg',
-        '/images/projects/cbi/cbi-website-2.jpg',
       ]
     },
     {
